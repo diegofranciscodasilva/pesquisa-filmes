@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="author" content="Diego Francisco da Silva">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Pesquisa Filmes</title>
+</head>
+
+<body>
+    <div id="container">
+        <div class="input-group">
+            <div class="input-icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <input type="text" id="search" class="input-field" placeholder="Pesquisar filmes..."
+                aria-label="Pesquisar filmes">
+        </div>
+        <ul class="items">
+            <li class="item">
+                <div class="item-image">
+                    <img src="./assets/images/dune.jpg" alt="Imagem do filme duna">
+                </div>
+                <div class="item-content">
+                    <h2 class="item-title">Duna</h2>
+                    <h3 class="item-subtitle">
+                        <i class="fa-solid fa-film"></i> Lançamento: (2021)
+                    </h3>
+                    <p class="item-description">Filme de ficção científica dirigido por Denis Villeneuve.</p>
+                </div>
+            </li>
+            <li class="item">
+                <div class="item-image">
+                    <img src="./assets/images/matrix.jpg" alt="Imagem do filme matrix">
+                </div>
+                <div class="item-content">
+                    <h2 class="item-title">Matrix</h2>
+                    <h3 class="item-subtitle">
+                        <i class="fa-solid fa-film"></i> Lançamento: (1999)
+                    </h3>
+                    <p class="item-description">Filme de ficção científica dirigido pelas irmãs Wachowski.</p>
+                </div>
+            </li>
+            <li class="item">
+                <div class="item-image">
+                    <img src="./assets/images/theavengers.jpg" alt="Imagem do filme the avengers">
+                </div>
+                <div class="item-content">
+                    <h2 class="item-title">The Avengers</h2>
+                    <h3 class="item-subtitle">
+                        <i class="fa-solid fa-film"></i> Lançamento: (2012)
+                    </h3>
+                    <p class="item-description">Filme de ficção científica dirigido por Joss Whedon.</p>
+                </div>
+            </li>
+            <li id="no_results" style="display: none;">
+                <p>Nenhum resultado encontrado.</p>
+            </li>
+        </ul>
+    </div>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
